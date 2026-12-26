@@ -32,7 +32,7 @@ export function lockableChoiceValue(
 ): string | null {
   if (key === 'carrier') return choices.carrierName;
   const value = choices[key];
-  return typeof value === 'string' ? value : null;
+  return typeof value === 'string' && value.trim() !== '' ? value : null;
 }
 
 /**
