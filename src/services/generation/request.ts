@@ -223,6 +223,16 @@ export function tempoAllowedForStyle(
   return !range || (tempo >= range[0] && tempo <= range[1]);
 }
 
+/** Meter options shared by the web and native creation forms. */
+export function styleMeterOptions(
+  style: string | undefined,
+  defaultMeter: string
+): readonly string[] {
+  return style === 'rock' || style === 'pop'
+    ? [defaultMeter, '6/8']
+    : [defaultMeter];
+}
+
 function timeSignatureMatches(
   timeSignature: GenerateScoreRequestDraft['timeSignature'],
   expected: string
@@ -250,7 +260,9 @@ export function styleSettingsAllowDraft(
     (draft.keySignature &&
       (!settings.keys.includes(draft.keySignature.fifths) ||
         (settings.mode && draft.keySignature.mode !== settings.mode))) ||
-    !timeSignatureMatches(draft.timeSignature, settings.timeSignature)
+    !styleMeterOptions(draft.style, settings.timeSignature).some(meter =>
+      timeSignatureMatches(draft.timeSignature, meter)
+    )
   ) {
     return false;
   }

@@ -62,13 +62,15 @@ export function generationChoiceLabelKey(key: LockableChoice): string {
  */
 export function regenerateWithLocks(
   record: GenerationRecord,
-  lockedKeys: Iterable<LockableChoice>
+  lockedKeys: Iterable<LockableChoice>,
+  selectedGroove?: string
 ): GenerateScoreRequest {
   const locks: Partial<GenerationChoices> = {};
   for (const key of lockedKeys) {
     if (key === 'carrier') locks.carrier = record.choices.carrier;
     else (locks as Record<string, unknown>)[key] = record.choices[key];
   }
+  if (selectedGroove) locks.groove = selectedGroove;
   return { ...record.request, choices: locks };
 }
 

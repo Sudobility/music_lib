@@ -1,3 +1,5 @@
+import { allNotes } from '@sudobility/music_types';
+import type { Score } from '@sudobility/music_types';
 /**
  * Editing the MIDI import options a wizard shows, with the field rules in one
  * place.
@@ -78,4 +80,17 @@ export function canImportMidi(options: MidiImportOptions | null): boolean {
     options !== null &&
     options.trackSelections.some(selection => selection.include)
   );
+}
+
+export function describeMidiImportPreview(score: Score, noNotes: string) {
+  const notes = allNotes(score).sort((a, b) => a.startTick - b.startTick);
+  const labels = notes
+    .slice(0, 12)
+    .map(({ pitch }) => `${pitch.step}${pitch.octave}`);
+  return {
+    noteCount: notes.length,
+    text: labels.length
+      ? labels.join(', ') + (notes.length > 12 ? ', ...' : '')
+      : noNotes,
+  };
 }
