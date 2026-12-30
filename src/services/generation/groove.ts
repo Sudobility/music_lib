@@ -24,6 +24,21 @@ const PITCH: Readonly<Record<string, number>> = {
   pulse: 36,
   cymbal: 42,
   secondPulse: 38,
+  stick: 37,
+  clap: 39,
+  tom: 45,
+  tambourine: 54,
+  cowbell: 56,
+  bongo: 60,
+  conga: 63,
+  timbale: 65,
+  agogo: 67,
+  shaker: 70,
+  guiro: 73,
+  clave: 75,
+  woodblock: 76,
+  cuica: 78,
+  triangle: 81,
 };
 const REQUIRED: Readonly<Record<string, readonly Position[]>> = {
   openHatFour: [

@@ -24,6 +24,25 @@ describe('shared groove controls', () => {
     );
   });
 
+  it('sounds every role of a measured percussion cell', () => {
+    const cell = groovePreviews('bossa nova', null, '4/4').find(
+      groove => groove.category === 'cell'
+    )!;
+    const pitches = groovePreviewSchedule(cell, 120).hits.map(hit => hit.midi);
+    // Kick and hat are the measured core. Cross-stick is an optional accent
+    // whose role the preview has to know how to sound.
+    expect(pitches).toEqual(expect.arrayContaining([36, 42, 37]));
+    // Salsa has no attack shared by every ensemble, so its audition is built
+    // from the instruments measured among the ensembles that use them.
+    const salsa = groovePreviews('salsa', null, '4/4').find(
+      groove => groove.category === 'cell'
+    )!;
+    expect(groovePreviewSchedule(salsa, 120).hits.map(hit => hit.midi)).toEqual(
+      expect.arrayContaining([56, 63, 73])
+    );
+    expect(groovePreviews('samba', null, '2/4')).toHaveLength(1);
+  });
+
   it('targets only the drum track and retains the score grid', () => {
     const score = createEmptyScore({ title: 'Test', measures: 4 });
     expect(prepareGrooveVariation(score, 'Vary the kit')).toBeNull();
