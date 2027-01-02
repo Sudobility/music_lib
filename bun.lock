@@ -6,11 +6,11 @@
       "name": "@sudobility/music_lib",
       "devDependencies": {
         "@eslint/js": "~9.39.5",
-        "@sudobility/music_client": "^0.4.118",
-        "@sudobility/music_codecs": "^0.2.75",
-        "@sudobility/music_editing": ">=0.0.75",
-        "@sudobility/music_player": "^0.1.94",
-        "@sudobility/music_types": "^0.13.75",
+        "@sudobility/music_client": "^0.4.119",
+        "@sudobility/music_codecs": "^0.2.76",
+        "@sudobility/music_editing": ">=0.0.76",
+        "@sudobility/music_player": "^0.1.95",
+        "@sudobility/music_types": "^0.13.76",
         "@sudobility/routing": ">=0.0.4",
         "@types/jsdom": "~30.0.0",
         "@types/node": "~26.6.5",
@@ -33,11 +33,11 @@
         "zustand": "~5.0.16",
       },
       "peerDependencies": {
-        "@sudobility/music_client": "^0.4.118",
-        "@sudobility/music_codecs": "^0.2.75",
-        "@sudobility/music_editing": ">=0.0.75",
-        "@sudobility/music_player": "^0.1.94",
-        "@sudobility/music_types": "^0.13.75",
+        "@sudobility/music_client": "^0.4.119",
+        "@sudobility/music_codecs": "^0.2.76",
+        "@sudobility/music_editing": ">=0.0.76",
+        "@sudobility/music_player": "^0.1.95",
+        "@sudobility/music_types": "^0.13.76",
         "@sudobility/routing": ">=0.0.4",
         "@sudobility/types": "^1.11.3",
         "immer": "^10.0.0 || ^11.0.0",
@@ -498,15 +498,15 @@
 
     "@sudobility/di": ["@sudobility/di@1.5.85", "https://npm.pkg.github.com/download/@sudobility/di/1.5.85/5914303c5376ee0a158b08bdff2955fe3392b4c0", { "peerDependencies": { "@notifee/react-native": ">=7.0.0", "@react-native-async-storage/async-storage": ">=1.19.0", "@react-native-community/netinfo": ">=9.0.0", "@react-native-firebase/analytics": ">=18.0.0", "@react-native-firebase/app": ">=18.0.0", "@react-native-firebase/messaging": ">=18.0.0", "@sudobility/types": "^1.9.78", "firebase": ">=11.0.0", "react": ">=18.0.0", "react-native": ">=0.70.0" } }, "sha512-SsRL5t8G2/Kck8bnZUz1H1XIKFDBeM3dK1w0UoaBZqHnxTHrSbVectxQYgF6zskzlPeA6GlKHYd8tB7YB0MFxA=="],
 
-    "@sudobility/music_client": ["@sudobility/music_client@0.4.118", "https://npm.pkg.github.com/download/@sudobility/music_client/0.4.118/e9562ef486a42954d07c56e162b836b6d2039e94", { "peerDependencies": { "@sudobility/di": "^1.5.92", "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5", "react": ">=18" } }, "sha512-nZcCT8iH0okHiiPwXBDWmyHmIHmDaFnIWuSwR5dpxYv1dS1I3E9fvPDHFggI5+J3HhLNQy7YPk6gl+Qo41aeFg=="],
+    "@sudobility/music_client": ["@sudobility/music_client@0.4.119", "https://npm.pkg.github.com/download/@sudobility/music_client/0.4.119/e277d3cf5545728c5689eeb454907ba63f45a91b", { "peerDependencies": { "@sudobility/di": "^1.5.92", "@sudobility/music_types": "^0.13.76", "@sudobility/types": "^1.11.3", "@tanstack/react-query": ">=5", "react": ">=18" } }, "sha512-nJlcXdr8p/gO19JCH5ey9YRq1Y0VGrrN2E5tAttyQHw+0LYx9d59kF0fRBkxm8TVpyEYaoBNe79VcyWCUPjzJw=="],
 
-    "@sudobility/music_codecs": ["@sudobility/music_codecs@0.2.75", "https://npm.pkg.github.com/download/@sudobility/music_codecs/0.2.75/54eb1d04c73baa2731050c495314584e2ee220b8", { "peerDependencies": { "@sudobility/music_types": "^0.13.75" } }, "sha512-PFeP6JeSMKAnW2VXhO1nLtlctKsB09pa7QfseA1ApEqANngjXtikXf2BZjleBi0AvQRZR1BJBi5g4B78Mwgk3w=="],
+    "@sudobility/music_codecs": ["@sudobility/music_codecs@0.2.76", "https://npm.pkg.github.com/download/@sudobility/music_codecs/0.2.76/43d17dd4df5d764d7839f6967c2fcbd319094ac0", { "peerDependencies": { "@sudobility/music_types": "^0.13.76" } }, "sha512-qyH/8MRaw/iPs3KZgTuYWdB3H4h5RQ1kSQFjNyeov2n5KST+7HwGBH2mEOaChsZSRd6nC6edWgrKk5azS74ttA=="],
 
-    "@sudobility/music_editing": ["@sudobility/music_editing@0.0.75", "https://npm.pkg.github.com/download/@sudobility/music_editing/0.0.75/7c6a9853c35332aaf40fb61b2b38521ada5a8b44", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "immer": "^11.1.18", "react": ">=18", "zustand": ">=5" } }, "sha512-qxUdQArT9aPerOvTYwgsnKnydvbN2FJ3RZKC+M3u/UZurpLnbnMgpI8YRrDMtdJA9b5j4A/o1tF7aUsPRC6DBw=="],
+    "@sudobility/music_editing": ["@sudobility/music_editing@0.0.76", "https://npm.pkg.github.com/download/@sudobility/music_editing/0.0.76/5d5a2bb88ea801bc96762a18542c3ab5a21b95e3", { "peerDependencies": { "@sudobility/music_types": "^0.13.76", "@sudobility/types": "^1.11.3", "immer": "^11.1.18", "react": ">=18", "zustand": ">=5" } }, "sha512-fQrsWb0oMK/zNnRj1karsZzDp2z8LbfE9Uax1OTzDAqJJu3v0HC7VQKCAgzQB8E4jtLEEE2c5EvYC6QPs4v6xw=="],
 
-    "@sudobility/music_player": ["@sudobility/music_player@0.1.94", "https://npm.pkg.github.com/download/@sudobility/music_player/0.1.94/c52f55192c2bbcf98d5468ef2dc33f8a611496dc", { "peerDependencies": { "@sudobility/music_types": "^0.13.75", "@sudobility/types": "^1.11.3", "react": ">=18.0.0" } }, "sha512-Yric6hV67sQulFjFTGd+mHkhCTDp7d6cBblXVVkOQ8bA5O1oBfDmWHjROVq0kq1kqvwU8dOXrSh72f6EJUc/2Q=="],
+    "@sudobility/music_player": ["@sudobility/music_player@0.1.95", "https://npm.pkg.github.com/download/@sudobility/music_player/0.1.95/83161ba7603b428831ab13235ee788699e8a9397", { "peerDependencies": { "@sudobility/music_types": "^0.13.76", "@sudobility/types": "^1.11.3", "react": ">=18.0.0" } }, "sha512-CtXdrdfE1VXDKLgTqA8BUkabsWanEZeFxkWqc0GuJXatj7CAOTICzLclro9b0sXkPCcEhDS02pGStTLF24yplw=="],
 
-    "@sudobility/music_types": ["@sudobility/music_types@0.13.75", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.75/0b4265425f8d6fc9cfed80dde80d47051ef8840c", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-xJhzb4UYfHskXpIKMD5ByKaOphvo6KZp1bs2980VGkLLadOh41fg4iugBBseOoKdKvjh1Zv3TkymeH5u2ex8xg=="],
+    "@sudobility/music_types": ["@sudobility/music_types@0.13.76", "https://npm.pkg.github.com/download/@sudobility/music_types/0.13.76/a7605bf1a9ca0996857faf3510eb1f8d520c6857", { "peerDependencies": { "@sudobility/types": "^1.11.3", "immer": "^10.0.0 || ^11.0.0", "zod": "^4.0.0" } }, "sha512-7hGjlzUKsNRbBlLrzRsbrobeoD9OBkFZlLkQgUbTq+9c8m4Nw9sHnph4OId6juFPQzSQyylxaWF4gqb9ZAdLTw=="],
 
     "@sudobility/routing": ["@sudobility/routing@0.0.4", "https://npm.pkg.github.com/download/@sudobility/routing/0.0.4/44ce5b4f9510514855b4fe8d60192057213225b5", { "peerDependencies": { "react": ">=18" } }, "sha512-oFOYEZYZrQlVqKBVtuYbotpWbdWJtC6xeawxOMzLHh0Qq4gMu/QW8CeOQwKb1tnXW8ZH4Riy5dN9UyrnDfGL/w=="],
 
